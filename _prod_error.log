@@ -1,0 +1,3 @@
+Production Completion DB Error: Column 'category' cannot be null in D:\public_html\Dashboard\Factory\production.php:178
+Production Completion DB Error: Column 'category' cannot be null in D:\public_html\Dashboard\Factory\production.php:178
+[2026-04-08 01:41:16] Consolidation Failed for ID PRD-008: Name='Bisleri', User='Bhuvnesh's Factory', Factory='Unnati Wires Factory', Unit='Peti', Size=12
